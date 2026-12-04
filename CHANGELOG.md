@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 ### Changed
 
 - Deps: update `@angular/cdk`, `@angular/material`, and `@angular/core` to 22.3.2.
+- Deps (dev): update `vitest` to 5.1.2.
 
 
 
