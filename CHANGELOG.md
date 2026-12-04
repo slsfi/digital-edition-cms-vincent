@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ### Changed
 
+- Update environments.
 - Update `nginx` to 1.30.8.
 - Deps: update `@angular/cdk`, `@angular/material`, and `@angular/core` to 22.3.2.
 - Deps (dev): update `eslint` to 10.16.0.
