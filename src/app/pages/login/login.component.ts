@@ -59,11 +59,12 @@ export class LoginComponent implements OnInit {
   loading$ = this.loadingService.loading$;
 
   environments = [
-    { value: 'https://api.sls.fi/', name: 'Production' },
-    { value: 'https://granska-api.sls.fi/', name: 'Staging' },
     { value: 'https://testa-api.sls.fi/', name: 'Development' },
+    { value: 'https://granqvist-api.sls.fi/', name: 'Granqvist production' },
+    { value: 'https://granska-historiskarecept-api.sls.fi/', name: 'Historiska recept granska' },
     { value: 'https://testa-jansson-api.sls.fi/', name: 'Jansson testa' },
     { value: 'https://granska-lukukirjat-api.sls.fi/', name: 'Lukukirjat granska' },
+    { value: 'https://ordsprak-api.sls.fi/', name: 'Ordspråk production' },
     { value: 'https://granska-parland-api.sls.fi/', name: 'Parland granska' },
     { value: 'https://soderholm-api.sls.fi/', name: 'Söderholm production' },
     { value: 'https://topelius-api.sls.fi/', name: 'Topelius production' },
