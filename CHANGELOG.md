@@ -8,14 +8,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## [Unreleased]
 
+
+
+## [4.1.4] – 2026-12-04
+
 ### Changed
 
-- Update environments.
-- Update `nginx` to 1.30.8.
-- Deps: update `@angular/cdk`, `@angular/material`, and `@angular/core` to 22.3.2.
-- Deps (dev): update `eslint` to 10.16.0.
-- Deps (dev): update `vitest` to 5.1.2.
-- Deps: update transitive dependencies.
+- Update environments. ([b57c22e](https://github.com/slsfi/digital-edition-cms-vincent/commit/b57c22e30c058b6c85a1bde3450477e123ebb318))
+- Update `nginx` to 1.30.8. ([8f2539a](https://github.com/slsfi/digital-edition-cms-vincent/commit/8f2539acd5df1e79bfad06af8e99802fe4951347))
+- Deps: update `@angular/cdk`, `@angular/material`, and `@angular/core` to 22.3.2. ([f1005f6](https://github.com/slsfi/digital-edition-cms-vincent/commit/f1005f6cf20f51f9fad64c4c93e75a80fa7c5b13))
+- Deps (dev): update `eslint` to 10.16.0. ([9a6dd62](https://github.com/slsfi/digital-edition-cms-vincent/commit/9a6dd62a222e6495b65da61b72ac4387896ad3a2))
+- Deps (dev): update `vitest` to 5.1.2. ([a13bf5f](https://github.com/slsfi/digital-edition-cms-vincent/commit/a13bf5fbffe52872b204ae4de22355f98b49b86a))
+- Deps: update transitive dependencies. ([1869368](https://github.com/slsfi/digital-edition-cms-vincent/commit/1869368cf4d3405c7fbb30db3f6e8c718e266e32))
 
 
 
@@ -625,7 +629,8 @@ Initial release.
 
 
 
-[unreleased]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.3...HEAD
+[unreleased]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.4...HEAD
+[4.1.4]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.3...4.1.4
 [4.1.3]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.2...4.1.3
 [4.1.2]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.1...4.1.2
 [4.1.1]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.0...4.1.1
