@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 - Deps (dev): update `eslint` to 10.17.0.
 - Deps (dev): update `jsdom` to 31.3.0.
 - Deps (dev): update `typescript-eslint` to 8.76.0.
+- Deps: update transitive dependencies.
 
 
 
