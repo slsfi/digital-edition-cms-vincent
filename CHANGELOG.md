@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ### Changed
 
+- Deps: update `@angular/cdk`, `@angular/material`, and `@angular/core` to 22.3.3, and `@angular/cli` to 22.3.1.
 - Deps (dev): update `jsdom` to 31.3.0.
 
 
