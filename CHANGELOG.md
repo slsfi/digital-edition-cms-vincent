@@ -14,8 +14,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 
 
-
-
 ## [4.1.4] – 2026-12-04
 
 ### Changed
