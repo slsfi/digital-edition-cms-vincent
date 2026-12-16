@@ -8,14 +8,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## [Unreleased]
 
+
+
+## [4.1.5] – 2026-12-16
+
 ### Changed
 
-- Update `nginx` to 1.30.9.
-- Deps: update `@angular/cdk`, `@angular/material`, and `@angular/core` to 22.3.3, and `@angular/cli` to 22.3.1.
-- Deps (dev): update `eslint` to 10.17.0.
-- Deps (dev): update `jsdom` to 31.3.0.
-- Deps (dev): update `typescript-eslint` to 8.76.0.
-- Deps: update transitive dependencies.
+- Update `nginx` to 1.30.9. ([41a0b89](https://github.com/slsfi/digital-edition-cms-vincent/commit/41a0b89e47c8c6318bdeda7771331f8874d430e8))
+- Deps: update `@angular/cdk`, `@angular/material`, and `@angular/core` to 22.3.3, and `@angular/cli` to 22.3.1. ([f3fa56c](https://github.com/slsfi/digital-edition-cms-vincent/commit/f3fa56c832c6f559b72aad6258d4e40be62dacce))
+- Deps (dev): update `eslint` to 10.17.0. ([fac0e9a](https://github.com/slsfi/digital-edition-cms-vincent/commit/fac0e9aed2c94d54ba32ab7d65adc42369b10c87))
+- Deps (dev): update `jsdom` to 31.3.0. ([25ad4f6](https://github.com/slsfi/digital-edition-cms-vincent/commit/25ad4f6a9ff9e3eb6ca063c6f475c396ce17de53))
+- Deps (dev): update `typescript-eslint` to 8.76.0. ([8075f50](https://github.com/slsfi/digital-edition-cms-vincent/commit/8075f5058cf97c107f8da6ff613f9f2963dd55ed))
+- Deps: update transitive dependencies. ([3763a0d](https://github.com/slsfi/digital-edition-cms-vincent/commit/3763a0dff226569f2b2b7ef742ffaf991b885f88))
 
 
 
