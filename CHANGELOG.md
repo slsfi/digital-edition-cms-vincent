@@ -642,7 +642,8 @@ Initial release.
 
 
 
-[unreleased]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.4...HEAD
+[unreleased]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.5...HEAD
+[4.1.5]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.4...4.1.5
 [4.1.4]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.3...4.1.4
 [4.1.3]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.2...4.1.3
 [4.1.2]: https://github.com/slsfi/digital-edition-cms-vincent/compare/4.1.1...4.1.2
